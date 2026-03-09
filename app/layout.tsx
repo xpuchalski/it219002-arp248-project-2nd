@@ -43,6 +43,8 @@ export default function RootLayout({
               </Link>
             </nav>
           </header>
+          <p>Many people have not discovered the full potential of research topic exploration, many students struggle to find relevant information efficiently, many more struggle even to find a research topic. This prototype aims to address these challenges by providing a guided approach to exploring research topics, by cataloguing a wide range of topics, that hope to pique your interest for your upcoming projects.</p>
+          <hr className="my-4 border-accent/30" />
           {children}
         </div>
       </body>
