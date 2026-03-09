@@ -1,36 +1,76 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Research Topic Discovery Prototype
 
-## Getting Started
+Small Next.js + TypeScript web app to compare two exploration modes for research paper discovery:
+- Explore (paper browsing + search + field toggles)
+- Guided Explore (chatbot-assisted recommendation)
+- Results dashboard (aggregated session analytics)
 
-First, run the development server:
+## Essential Question
+
+Does structured field filtering improve research topic discovery compared to raw browsing?
+
+## Claim
+
+Guided exploration with structured filtering will produce a higher success rate and lower average time to topic discovery than raw browsing.
+
+## Definition of Success
+
+Success is recorded when a user clicks the `I Found a Topic` button in either mode.
+
+## Data Collection Method
+
+The app records a session when the user exits a mode or clicks `I Found a Topic`.
+Each session stores:
+- `mode` (`raw` or `guided`)
+- `durationSeconds` (time spent)
+- `paperClicks`
+- `filtersUsed` (guided mode interactions only)
+- `foundTopic` (true/false)
+
+Session data is saved in browser local storage (`research_sessions_v1`) for this prototype.
+
+## Limitations
+
+- Local storage is client-side only and can be cleared by users.
+- No authentication means sessions are anonymous and device-specific.
+- Static paper dataset is synthetic and may not reflect real browsing behavior.
+- Small sample sizes can produce noisy comparisons.
+
+## Dataset
+
+Static file: `data/research-papers.json`
+- 120 papers
+- fields per paper: `id`, `title`, `url`, `field`
+
+## Pages
+
+- `/` — Explore (paper list + field toggles)
+- `/guided` — Guided Explore chatbot + recommended paper section
+- `/results` — Results Dashboard
+
+## Chatbot Key Setup
+
+Server-side chatbot requests use `OPENAI_API_KEY`.
+
+Preferred setup:
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+echo "OPENAI_API_KEY=your_key_here" >> .env.local
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+For your current local prototype, the app also tries reading a key from `.gitignore.tmp` if `OPENAI_API_KEY` is not set.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Run
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm install
+npm run dev
+```
 
-## Learn More
+Open `http://localhost:3000`.
 
-To learn more about Next.js, take a look at the following resources:
+## Build
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```bash
+npm run build
+```

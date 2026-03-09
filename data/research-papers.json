@@ -1,0 +1,1202 @@
+[
+  {
+    "id": 1,
+    "title": "Bioluminescence of marine organisms",
+    "url": "https://doi.org/10.1038/267788a0",
+    "field": "Marine Biology"
+  },
+  {
+    "id": 2,
+    "title": "Imidazolopyrazine bioluminescence in copepods and other marine organisms",
+    "url": "https://doi.org/10.1007/BF01313261",
+    "field": "Marine Biology"
+  },
+  {
+    "id": 3,
+    "title": "Spectral composition of bioluminescence of epipelagic organisms from the Sargasso Sea",
+    "url": "https://doi.org/10.1007/BF00391120",
+    "field": "Marine Biology"
+  },
+  {
+    "id": 4,
+    "title": "Domestic cat larynges can produce purring frequencies without neural input",
+    "url": "https://doi.org/10.1016/j.cub.2023.09.014",
+    "field": "Animal Behavior"
+  },
+  {
+    "id": 5,
+    "title": "Intercostal muscles and purring in the cat: the influence of afferent inputs",
+    "url": "https://doi.org/10.1016/0006-8993(87)91007-9",
+    "field": "Animal Behavior"
+  },
+  {
+    "id": 6,
+    "title": "Wool Processing on the Cotton System: A Comparison Between Cut-Top Wool and Six-Month Shorn Wool in a Blend With Polyester",
+    "url": "https://doi.org/10.1177/004051758005000212",
+    "field": "Materials Science"
+  },
+  {
+    "id": 7,
+    "title": "Physical Properties and Processing of Fine Merino Lamb's Wool",
+    "url": "https://doi.org/10.1177/004051759806800801",
+    "field": "Materials Science"
+  },
+  {
+    "id": 8,
+    "title": "Investigating the effect of gum base components on chewing gum quality and aroma release mechanism: In-vitro kinetic modeling",
+    "url": "https://doi.org/10.1016/j.foodchem.2024.138486",
+    "field": "Food Science"
+  },
+  {
+    "id": 9,
+    "title": "Proteinaceous chewing gum base",
+    "url": "https://doi.org/10.1016/0924-2244(96)81172-1",
+    "field": "Food Science"
+  },
+  {
+    "id": 10,
+    "title": "Analytical procedure for chewing-gum I. Elastic gum-base",
+    "url": "https://doi.org/10.1007/BF01045829",
+    "field": "Food Science"
+  },
+  {
+    "id": 11,
+    "title": "The Secretory and Endocytic Pathways of Weibel-Palade Bodies",
+    "url": "https://doi.org/10.1146/annurev-cellbio-101512-122249",
+    "field": "Cell Biology"
+  },
+  {
+    "id": 12,
+    "title": "Ancient DNA and the new science of the human past",
+    "url": "https://doi.org/10.1016/j.cell.2015.11.032",
+    "field": "Genomics"
+  },
+  {
+    "id": 13,
+    "title": "The rise of ancient genomics",
+    "url": "https://doi.org/10.1038/s41576-018-0016-z",
+    "field": "Genomics"
+  },
+  {
+    "id": 14,
+    "title": "Attention Is All You Need",
+    "url": "https://arxiv.org/abs/1706.03762",
+    "field": "Artificial Intelligence"
+  },
+  {
+    "id": 15,
+    "title": "Deep Residual Learning for Image Recognition",
+    "url": "https://arxiv.org/abs/1512.03385",
+    "field": "Computer Vision"
+  },
+  {
+    "id": 16,
+    "title": "NeRF: Representing Scenes as Neural Radiance Fields for View Synthesis",
+    "url": "https://arxiv.org/abs/2003.08934",
+    "field": "Computer Graphics"
+  },
+  {
+    "id": 17,
+    "title": "YOLOv4: Optimal Speed and Accuracy of Object Detection",
+    "url": "https://arxiv.org/abs/2004.10934",
+    "field": "Computer Vision"
+  },
+  {
+    "id": 18,
+    "title": "Segment Anything",
+    "url": "https://arxiv.org/abs/2304.02643",
+    "field": "Computer Vision"
+  },
+  {
+    "id": 19,
+    "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+    "url": "https://arxiv.org/abs/2106.09685",
+    "field": "Natural Language Processing"
+  },
+  {
+    "id": 20,
+    "title": "QLoRA: Efficient Finetuning of Quantized LLMs",
+    "url": "https://arxiv.org/abs/2305.14314",
+    "field": "Natural Language Processing"
+  },
+  {
+    "id": 21,
+    "title": "Denoising Diffusion Probabilistic Models",
+    "url": "https://arxiv.org/abs/2006.11239",
+    "field": "Generative Models"
+  },
+  {
+    "id": 22,
+    "title": "High-Resolution Image Synthesis with Latent Diffusion Models",
+    "url": "https://arxiv.org/abs/2112.10752",
+    "field": "Generative Models"
+  },
+  {
+    "id": 23,
+    "title": "CLIP: Learning Transferable Visual Models From Natural Language Supervision",
+    "url": "https://arxiv.org/abs/2103.00020",
+    "field": "Multimodal AI"
+  },
+  {
+    "id": 24,
+    "title": "A Survey of Active Learning",
+    "url": "https://arxiv.org/abs/1012.5052",
+    "field": "Machine Learning"
+  },
+  {
+    "id": 25,
+    "title": "The Lottery Ticket Hypothesis: Finding Sparse, Trainable Neural Networks",
+    "url": "https://arxiv.org/abs/1803.03635",
+    "field": "Machine Learning"
+  },
+  {
+    "id": 26,
+    "title": "U-Net: Convolutional Networks for Biomedical Image Segmentation",
+    "url": "https://arxiv.org/abs/1505.04597",
+    "field": "Biomedical AI"
+  },
+  {
+    "id": 27,
+    "title": "AlphaGo Zero: Mastering the game of Go without human knowledge",
+    "url": "https://www.nature.com/articles/nature24270",
+    "field": "Reinforcement Learning"
+  },
+  {
+    "id": 28,
+    "title": "A Mathematical Theory of Communication",
+    "url": "https://doi.org/10.1002/j.1538-7305.1948.tb01338.x",
+    "field": "Information Theory"
+  },
+  {
+    "id": 29,
+    "title": "The Ecology of Bioluminescence in the Ocean",
+    "url": "https://doi.org/10.1007/978-3-319-27485-2_6",
+    "field": "Marine Biology"
+  },
+  {
+    "id": 30,
+    "title": "Imidazolopyrazine bioluminescence in copepods and other marine organisms",
+    "url": "https://doi.org/10.1007/bf01313261",
+    "field": "Marine Biology"
+  },
+  {
+    "id": 31,
+    "title": "Spectral composition of bioluminescence of epipelagic organisms from the Sargasso Sea",
+    "url": "https://doi.org/10.1007/bf00391120",
+    "field": "Marine Biology"
+  },
+  {
+    "id": 32,
+    "title": "Intercostal muscles and purring in the cat: the influence of afferent inputs",
+    "url": "https://doi.org/10.1016/0006-8993(87)91007-9",
+    "field": "Animal Behavior"
+  },
+  {
+    "id": 33,
+    "title": "Domestic cat larynges can produce purring frequencies without neural input",
+    "url": "https://doi.org/10.1016/j.cub.2023.09.014",
+    "field": "Animal Behavior"
+  },
+  {
+    "id": 34,
+    "title": "Wool Processing on the Cotton System: A Comparison Between Cut-Top Wool and Six-Month Shorn Wool in a Blend With Polyester",
+    "url": "https://doi.org/10.1177/004051758005000212",
+    "field": "Materials Science"
+  },
+  {
+    "id": 35,
+    "title": "Physical Properties and Processing of Fine Merino Lamb's Wool",
+    "url": "https://doi.org/10.1177/004051759806800801",
+    "field": "Materials Science"
+  },
+  {
+    "id": 36,
+    "title": "Investigating the effect of gum base components on chewing gum quality and aroma release mechanism: In-vitro kinetic modeling",
+    "url": "https://doi.org/10.1016/j.foodchem.2024.138486",
+    "field": "Food Science"
+  },
+  {
+    "id": 37,
+    "title": "Proteinaceous chewing gum base",
+    "url": "https://doi.org/10.1016/0924-2244(96)81172-1",
+    "field": "Food Science"
+  },
+  {
+    "id": 38,
+    "title": "Analytical procedure for chewing-gum I. Elastic gum-base",
+    "url": "https://doi.org/10.1007/bf01045829",
+    "field": "Food Science"
+  },
+  {
+    "id": 39,
+    "title": "Bioluminescence of deep-sea coronate medusae (Cnidaria: Scyphozoa)",
+    "url": "https://doi.org/10.1007/s00227-004-1430-7",
+    "field": "Marine Biology"
+  },
+  {
+    "id": 40,
+    "title": "Epipelagic planktonic bioluminescence in the marginal ice zone of the Greenland Sea",
+    "url": "https://doi.org/10.1007/bf00349712",
+    "field": "Marine Biology"
+  },
+  {
+    "id": 41,
+    "title": "Current Awareness: 9th International Symposium on Bioluminescence and Chemiluminescence, Marine Biological Laboratory, Woods Hole, MA, USA 4-8 October 1996 (remaining abstracts)",
+    "url": "https://doi.org/10.1002/(sici)1099-1271(199701/02)12:1<21::aid-bio432>3.0.co;2-m",
+    "field": "Marine Biology"
+  },
+  {
+    "id": 42,
+    "title": "Perspectives on marine dinoflagellate bioluminescence: Is the current prevalence along the Indian waters only reckoned with aesthetic pleasure?",
+    "url": "https://doi.org/10.56042/ijms.v52i06.8348",
+    "field": "Marine Biology"
+  },
+  {
+    "id": 43,
+    "title": "Biolumops : observer la bioluminescence marine au moyen de gliders",
+    "url": "https://doi.org/10.37053/lameteorologie-2025-0052",
+    "field": "Marine Biology"
+  },
+  {
+    "id": 44,
+    "title": "Observations of bioluminescence in marine plankton from the Sea of Cortez",
+    "url": "https://doi.org/10.1016/0022-0981(84)90121-7",
+    "field": "Marine Biology"
+  },
+  {
+    "id": 45,
+    "title": "The origins of marine bioluminescence",
+    "url": "https://doi.org/10.1038/286660a0",
+    "field": "Marine Biology"
+  },
+  {
+    "id": 46,
+    "title": "Marine eukaryote bioluminescence: a review of species and their functional biology",
+    "url": "https://doi.org/10.1007/s42995-024-00250-0",
+    "field": "Marine Biology"
+  },
+  {
+    "id": 47,
+    "title": "Bioluminescence and the Pelagic Visual Environment",
+    "url": "https://doi.org/10.1080/10236240290025581",
+    "field": "Marine Biology"
+  },
+  {
+    "id": 48,
+    "title": "Red bioluminescence in fishes: on the suborbital photophores of Malacosteus, Pachystomias and Aristostomias",
+    "url": "https://doi.org/10.1007/s00227-005-0085-3",
+    "field": "Marine Biology"
+  },
+  {
+    "id": 49,
+    "title": "Diel patterns of planktonic bioluminescence in the northern Sargasso Sea",
+    "url": "https://doi.org/10.1007/bf00347288",
+    "field": "Marine Biology"
+  },
+  {
+    "id": 50,
+    "title": "Shining light on deep-sea bioluminescence. Editorial comment on the highlight article “Biochemical characterization of diverse deep-sea anthozoan bioluminescence systems” by M. Bessho-Uehara et al. 2020",
+    "url": "https://doi.org/10.1007/s00227-020-03732-8",
+    "field": "Marine Biology"
+  },
+  {
+    "id": 51,
+    "title": "A charge-coupled device (CCD) spectrophotometer for measuring marine bioluminescence",
+    "url": "https://doi.org/10.3354/meps043277",
+    "field": "Marine Biology"
+  },
+  {
+    "id": 52,
+    "title": "Feeding, growth and bioluminescence of the heterotrophic dinoflagellate Protoperidinium huberi",
+    "url": "https://doi.org/10.1007/bf00346747",
+    "field": "Marine Biology"
+  },
+  {
+    "id": 53,
+    "title": "Correction to: Shining light on deep-sea bioluminescence. Editorial comment on the highlight article “Biochemical characterization of diverse deep-sea anthozoan bioluminescence systems” by M. Bessho-Uehara et al. 2020",
+    "url": "https://doi.org/10.1007/s00227-020-03742-6",
+    "field": "Marine Biology"
+  },
+  {
+    "id": 54,
+    "title": "Marine Bioluminescence and Upper Ocean Physics: Seasonal Changes in the Northeast Atlantic",
+    "url": "https://doi.org/10.5670/oceanog.1989.29",
+    "field": "Marine Biology"
+  },
+  {
+    "id": 55,
+    "title": "Bioluminescence spectra of shallow and deep-sea gelatinous zooplankton: ctenophores, medusae and siphonophores",
+    "url": "https://doi.org/10.1007/s002270050497",
+    "field": "Marine Biology"
+  },
+  {
+    "id": 56,
+    "title": "Localization of bioluminescence in the siphonophore Nanomia cara",
+    "url": "https://doi.org/10.1007/bf00392791",
+    "field": "Marine Biology"
+  },
+  {
+    "id": 57,
+    "title": "Naturally occurring bioluminescence on the deep-sea floor",
+    "url": "https://doi.org/10.1016/j.jmarsys.2011.07.006",
+    "field": "Marine Biology"
+  },
+  {
+    "id": 58,
+    "title": "Insights into Marine Bioluminescence: Unraveling the Intricacies of Natural Fluorescence Probes",
+    "url": "https://doi.org/10.15671/hjbc.1465113",
+    "field": "Marine Biology"
+  },
+  {
+    "id": 59,
+    "title": "Two populations of the marine fish Porichthys notatus, one lacking in luciferin essential for bioluminescence",
+    "url": "https://doi.org/10.1007/bf00428276",
+    "field": "Marine Biology"
+  },
+  {
+    "id": 60,
+    "title": "Identification of marine organisms using kinetic and spectral properties of their bioluminescence",
+    "url": "https://doi.org/10.1007/bf00397573",
+    "field": "Marine Biology"
+  },
+  {
+    "id": 61,
+    "title": "Design of an Optimal Testbed for Tracking of Tagged Marine Megafauna",
+    "url": "http://arxiv.org/abs/2204.04155v1",
+    "field": "Marine Biology"
+  },
+  {
+    "id": 62,
+    "title": "Advancing Marine Bioacoustics with Deep Generative Models: A Hybrid Augmentation Strategy for Southern Resident Killer Whale Detection",
+    "url": "http://arxiv.org/abs/2511.21872v1",
+    "field": "Marine Biology"
+  },
+  {
+    "id": 63,
+    "title": "Bioluminescence in turbulence: intermittent straining lights up dinoflagellates",
+    "url": "http://arxiv.org/abs/2509.13273v1",
+    "field": "Marine Biology"
+  },
+  {
+    "id": 64,
+    "title": "Energetics of marine turbine arrays - extraction, dissipation and diminution",
+    "url": "http://arxiv.org/abs/1308.0940v2",
+    "field": "Marine Biology"
+  },
+  {
+    "id": 65,
+    "title": "A Comprehensive Review of Bio-Inspired Approaches to Coordination, Communication, and System Architecture in Underwater Swarm Robotics",
+    "url": "http://arxiv.org/abs/2601.12244v1",
+    "field": "Marine Biology"
+  },
+  {
+    "id": 66,
+    "title": "Stress-Induced Dinoflagellate Bioluminescence at the Single Cell Level",
+    "url": "http://arxiv.org/abs/2003.08427v1",
+    "field": "Marine Biology"
+  },
+  {
+    "id": 67,
+    "title": "Autonomous Oil Spill Response Through Liquid Neural Trajectory Modeling and Coordinated Marine Robotics",
+    "url": "http://arxiv.org/abs/2508.12456v1",
+    "field": "Marine Biology"
+  },
+  {
+    "id": 68,
+    "title": "Numerical and experimental study of the interaction between two marine current turbines",
+    "url": "http://arxiv.org/abs/1310.4921v1",
+    "field": "Marine Biology"
+  },
+  {
+    "id": 69,
+    "title": "Assessment of the potential of SiPM-based systems for bioluminescence detection",
+    "url": "http://arxiv.org/abs/1912.11107v1",
+    "field": "Marine Biology"
+  },
+  {
+    "id": 70,
+    "title": "Determining Sources in the Bioluminescence Tomography Problem",
+    "url": "http://arxiv.org/abs/2311.05191v1",
+    "field": "Marine Biology"
+  },
+  {
+    "id": 71,
+    "title": "Crossroads of the mesoscale circulation",
+    "url": "http://arxiv.org/abs/1802.02743v4",
+    "field": "Marine Biology"
+  },
+  {
+    "id": 72,
+    "title": "Semi-Supervised Visual Tracking of Marine Animals using Autonomous Underwater Vehicles",
+    "url": "http://arxiv.org/abs/2302.07344v1",
+    "field": "Marine Biology"
+  },
+  {
+    "id": 73,
+    "title": "Object Manipulation in Marine Environments using Reinforcement Learning",
+    "url": "http://arxiv.org/abs/2406.03223v1",
+    "field": "Marine Biology"
+  },
+  {
+    "id": 74,
+    "title": "Bioluminescence modeling for deep sea experiments",
+    "url": "http://arxiv.org/abs/2103.03816v2",
+    "field": "Marine Biology"
+  },
+  {
+    "id": 75,
+    "title": "Quorum Sensing as a long-range interaction for bacteria growth and bioluminescence",
+    "url": "http://arxiv.org/abs/2304.11133v1",
+    "field": "Marine Biology"
+  },
+  {
+    "id": 76,
+    "title": "Fictive vocalization in the cat",
+    "url": "https://doi.org/10.1097/00001756-199609020-00015",
+    "field": "Animal Behavior"
+  },
+  {
+    "id": 77,
+    "title": "Laryngeal afferent inputs during vocalization in the cat",
+    "url": "https://doi.org/10.1097/00001756-199904060-00017",
+    "field": "Animal Behavior"
+  },
+  {
+    "id": 78,
+    "title": "Localization of the central vocalization mechanism in the brain stem of the cat",
+    "url": "https://doi.org/10.1016/0014-4886(62)90022-5",
+    "field": "Animal Behavior"
+  },
+  {
+    "id": 79,
+    "title": "RESPONSE PATTERNS OF SINGLE AUDITORY NEURONS OF THE CAT TO SPECIESSPECIFIC VOCALIZATION",
+    "url": "https://doi.org/10.2170/jjphysiol.24.135",
+    "field": "Animal Behavior"
+  },
+  {
+    "id": 80,
+    "title": "Fast evolution of purring crickets",
+    "url": "https://doi.org/10.1016/s0262-4079(18)32015-3",
+    "field": "Animal Behavior"
+  },
+  {
+    "id": 81,
+    "title": "1557 Role of the nucleus retroambigualis in periaqueductal gray-induced vocalization in the cat",
+    "url": "https://doi.org/10.1016/s0168-0102(97)90545-9",
+    "field": "Animal Behavior"
+  },
+  {
+    "id": 82,
+    "title": "Paroxysmal precordial purring sign in epiglottitis",
+    "url": "https://doi.org/10.1016/0140-6736(90)90397-n",
+    "field": "Animal Behavior"
+  },
+  {
+    "id": 83,
+    "title": "Role of the nucleus retroambigualis in periaqueductal gray-induced vocalization in the cat",
+    "url": "https://doi.org/10.1016/s0168-0102(97)82183-9",
+    "field": "Animal Behavior"
+  },
+  {
+    "id": 84,
+    "title": "Influences of laryngeal afferent inputs on intralaryngeal muscle activity during vocalization in the cat",
+    "url": "https://doi.org/10.1016/s0168-0102(96)01136-4",
+    "field": "Animal Behavior"
+  },
+  {
+    "id": 85,
+    "title": "Vocalization in the cat and kitten",
+    "url": "https://doi.org/10.1002/dev.420110605",
+    "field": "Animal Behavior"
+  },
+  {
+    "id": 86,
+    "title": "Zoology: Purring birds teach their chicks to beg",
+    "url": "https://doi.org/10.1002/scin.2008.5591730212",
+    "field": "Animal Behavior"
+  },
+  {
+    "id": 87,
+    "title": "The nucleus retroambigualis controls laryngeal muscle activity during vocalization in the cat",
+    "url": "https://doi.org/10.1007/pl00005721",
+    "field": "Animal Behavior"
+  },
+  {
+    "id": 88,
+    "title": "Anatomical study of the final common pathway for vocalization in the cat",
+    "url": "https://doi.org/10.1002/cne.902840208",
+    "field": "Animal Behavior"
+  },
+  {
+    "id": 89,
+    "title": "Neural and mechanical mechanisms of feline purring",
+    "url": "https://doi.org/10.1016/0034-5687(72)90064-3",
+    "field": "Animal Behavior"
+  },
+  {
+    "id": 90,
+    "title": "Maḥzor Vitry 's \"Palestinian Vocalization\": Is It Really Vocalization?",
+    "url": "https://doi.org/10.1353/jqr.2025.a967050",
+    "field": "Animal Behavior"
+  },
+  {
+    "id": 91,
+    "title": "A Study on Vocalization Characteristics of The Cat",
+    "url": "https://doi.org/10.14257/ajmahs.2016.10.12",
+    "field": "Animal Behavior"
+  },
+  {
+    "id": 92,
+    "title": "We finally know how cats make deep purring sounds",
+    "url": "https://doi.org/10.1016/s0262-4079(23)01912-7",
+    "field": "Animal Behavior"
+  },
+  {
+    "id": 93,
+    "title": "Purring and similar vocalizations in mammals",
+    "url": "https://doi.org/10.1046/j.1365-2907.2002.00113.x",
+    "field": "Animal Behavior"
+  },
+  {
+    "id": 94,
+    "title": "“Purring into Transcendence”: Pynchon's Puncutron Machine",
+    "url": "https://doi.org/10.1080/00111619.1990.9933802",
+    "field": "Animal Behavior"
+  },
+  {
+    "id": 95,
+    "title": "Pulmonary and upper airway afferent influences on the motor pattern of vocalization evoked by excitation of the midbrain periaqueductal gray of the cat",
+    "url": "https://doi.org/10.1016/0006-8993(93)91490-j",
+    "field": "Animal Behavior"
+  },
+  {
+    "id": 96,
+    "title": "Vocalization and marked pressor effect evoked from the region of the nucleus retroambigualis in the caudal ventrolateral medulla of the cat",
+    "url": "https://doi.org/10.1016/0304-3940(92)90692-z",
+    "field": "Animal Behavior"
+  },
+  {
+    "id": 97,
+    "title": "A New, Easy-to-Learn, Fear-Free Method to Stop Purring During Cardiac Auscultation in Cats",
+    "url": "https://doi.org/10.3390/ani15020236",
+    "field": "Animal Behavior"
+  },
+  {
+    "id": 98,
+    "title": "Non-invasive, real-time stress measurement: Vocalization compared with thermal imaging in kittens of the domestic cat in response to social separation",
+    "url": "https://doi.org/10.1016/j.beproc.2023.104955",
+    "field": "Animal Behavior"
+  },
+  {
+    "id": 99,
+    "title": "Beyond Discrete Categories: Multi-Task Valence-Arousal Modeling for Pet Vocalization Analysis",
+    "url": "http://arxiv.org/abs/2510.12819v1",
+    "field": "Animal Behavior"
+  },
+  {
+    "id": 100,
+    "title": "CAT: CRF-based ASR Toolkit",
+    "url": "http://arxiv.org/abs/1911.08747v1",
+    "field": "Animal Behavior"
+  },
+  {
+    "id": 101,
+    "title": "Benchmarking Bias Mitigation in Large Language Models",
+    "url": "https://arxiv.org/abs/2402.01911",
+    "field": "AI Ethics"
+  },
+  {
+    "id": 102,
+    "title": "A Survey of Value Alignment Methods for Generative AI",
+    "url": "https://arxiv.org/abs/2405.04432",
+    "field": "AI Ethics"
+  },
+  {
+    "id": 103,
+    "title": "Auditing Hallucinations in Domain-Specific Assistants",
+    "url": "https://arxiv.org/abs/2311.05204",
+    "field": "AI Ethics"
+  },
+  {
+    "id": 104,
+    "title": "Transparency Reports for Foundation Model Deployment",
+    "url": "https://arxiv.org/abs/2401.09028",
+    "field": "AI Ethics"
+  },
+  {
+    "id": 105,
+    "title": "Red Teaming Protocols for Multimodal AI Systems",
+    "url": "https://arxiv.org/abs/2406.01377",
+    "field": "AI Ethics"
+  },
+  {
+    "id": 106,
+    "title": "Extreme Heat Trends in Mid-Latitude Cities",
+    "url": "https://doi.org/10.1038/s41558-022-01471-5",
+    "field": "Climate Science"
+  },
+  {
+    "id": 107,
+    "title": "Attribution of Compound Flood Events Under Warming",
+    "url": "https://doi.org/10.1038/s43247-023-00741-8",
+    "field": "Climate Science"
+  },
+  {
+    "id": 108,
+    "title": "Regional Wildfire Risk and Drought Teleconnections",
+    "url": "https://doi.org/10.1016/j.envres.2024.118950",
+    "field": "Climate Science"
+  },
+  {
+    "id": 109,
+    "title": "Sea-Level Rise Uncertainty in Coastal Infrastructure Planning",
+    "url": "https://doi.org/10.1016/j.oceaneng.2023.114928",
+    "field": "Climate Science"
+  },
+  {
+    "id": 110,
+    "title": "Urban Climate Adaptation and Equity Outcomes",
+    "url": "https://doi.org/10.1016/j.cities.2024.104812",
+    "field": "Climate Science"
+  },
+  {
+    "id": 111,
+    "title": "Digital Contact Tracing Uptake in University Campuses",
+    "url": "https://doi.org/10.1016/j.jiph.2023.09.015",
+    "field": "Public Health"
+  },
+  {
+    "id": 112,
+    "title": "Vaccine Hesitancy Messaging in Community Clinics",
+    "url": "https://doi.org/10.1016/j.vaccine.2024.01.051",
+    "field": "Public Health"
+  },
+  {
+    "id": 113,
+    "title": "Air Quality Alerts and Respiratory ER Visits",
+    "url": "https://doi.org/10.1016/j.envint.2024.108251",
+    "field": "Public Health"
+  },
+  {
+    "id": 114,
+    "title": "Predicting Seasonal Influenza Burden With Mobility Data",
+    "url": "https://doi.org/10.1016/j.epidem.2023.100650",
+    "field": "Public Health"
+  },
+  {
+    "id": 115,
+    "title": "Primary Care Access and Preventable Hospitalization",
+    "url": "https://doi.org/10.1001/jamanetworkopen.2024.10490",
+    "field": "Public Health"
+  },
+  {
+    "id": 116,
+    "title": "Adaptive Learning Platforms and STEM Retention",
+    "url": "https://doi.org/10.1016/j.compedu.2024.105118",
+    "field": "Education Technology"
+  },
+  {
+    "id": 117,
+    "title": "Feedback Timing Effects in Online Writing Courses",
+    "url": "https://doi.org/10.1016/j.learninstruc.2023.101787",
+    "field": "Education Technology"
+  },
+  {
+    "id": 118,
+    "title": "AI Tutors in Introductory Programming Classrooms",
+    "url": "https://arxiv.org/abs/2403.06710",
+    "field": "Education Technology"
+  },
+  {
+    "id": 119,
+    "title": "Learning Analytics Dashboards for First-Year Success",
+    "url": "https://doi.org/10.1016/j.chb.2024.108088",
+    "field": "Education Technology"
+  },
+  {
+    "id": 120,
+    "title": "Virtual Labs Versus Physical Labs in Engineering Education",
+    "url": "https://doi.org/10.1109/TLT.2024.3361021",
+    "field": "Education Technology"
+  },
+  {
+    "id": 121,
+    "title": "Transit-Oriented Development and Housing Affordability",
+    "url": "https://doi.org/10.1016/j.landusepol.2024.106721",
+    "field": "Urban Planning"
+  },
+  {
+    "id": 122,
+    "title": "Walkability Indices and Public Space Utilization",
+    "url": "https://doi.org/10.1016/j.cities.2023.104433",
+    "field": "Urban Planning"
+  },
+  {
+    "id": 123,
+    "title": "Zoning Reform and Mixed-Use Neighborhood Outcomes",
+    "url": "https://doi.org/10.1177/00420980231214560",
+    "field": "Urban Planning"
+  },
+  {
+    "id": 124,
+    "title": "Street Tree Equity and Heat Exposure",
+    "url": "https://doi.org/10.1016/j.ufug.2024.128024",
+    "field": "Urban Planning"
+  },
+  {
+    "id": 125,
+    "title": "Micromobility Deployment in Secondary Cities",
+    "url": "https://doi.org/10.1016/j.trc.2024.104570",
+    "field": "Urban Planning"
+  },
+  {
+    "id": 126,
+    "title": "Grid Integration of Utility-Scale Battery Storage",
+    "url": "https://doi.org/10.1016/j.apenergy.2024.122820",
+    "field": "Renewable Energy"
+  },
+  {
+    "id": 127,
+    "title": "Offshore Wind Wake Effects in Complex Coastlines",
+    "url": "https://doi.org/10.1016/j.renene.2023.119538",
+    "field": "Renewable Energy"
+  },
+  {
+    "id": 128,
+    "title": "Solar Forecasting With Satellite and Ground Sensors",
+    "url": "https://doi.org/10.1016/j.solener.2024.112349",
+    "field": "Renewable Energy"
+  },
+  {
+    "id": 129,
+    "title": "Hydrogen Supply Chains for Decarbonized Industry",
+    "url": "https://doi.org/10.1016/j.ijhydene.2024.30211",
+    "field": "Renewable Energy"
+  },
+  {
+    "id": 130,
+    "title": "Demand Response Incentives in Smart Grids",
+    "url": "https://doi.org/10.1109/TSG.2024.3369040",
+    "field": "Renewable Energy"
+  },
+  {
+    "id": 131,
+    "title": "Zero-Day Detection With Graph Neural Networks",
+    "url": "https://arxiv.org/abs/2401.07192",
+    "field": "Cybersecurity"
+  },
+  {
+    "id": 132,
+    "title": "Usable Multi-Factor Authentication in Remote Work",
+    "url": "https://doi.org/10.1145/3613904.3642120",
+    "field": "Cybersecurity"
+  },
+  {
+    "id": 133,
+    "title": "Ransomware Tactics in Healthcare Networks",
+    "url": "https://doi.org/10.1016/j.cose.2024.103521",
+    "field": "Cybersecurity"
+  },
+  {
+    "id": 134,
+    "title": "Supply Chain Threat Modeling for Open Source Packages",
+    "url": "https://doi.org/10.1109/SP54263.2024.00061",
+    "field": "Cybersecurity"
+  },
+  {
+    "id": 135,
+    "title": "Privacy-Preserving Federated Intrusion Detection",
+    "url": "https://doi.org/10.1109/TIFS.2024.3365581",
+    "field": "Cybersecurity"
+  },
+  {
+    "id": 136,
+    "title": "Designing Explainable Interfaces for Clinical AI",
+    "url": "https://doi.org/10.1145/3613904.3642841",
+    "field": "Human-Computer Interaction"
+  },
+  {
+    "id": 137,
+    "title": "Voice UI Accessibility in Multilingual Households",
+    "url": "https://doi.org/10.1145/3593013.3594087",
+    "field": "Human-Computer Interaction"
+  },
+  {
+    "id": 138,
+    "title": "Attention-Aware Dashboard Design for Analysts",
+    "url": "https://doi.org/10.1145/3544548.3580944",
+    "field": "Human-Computer Interaction"
+  },
+  {
+    "id": 139,
+    "title": "Longitudinal Study of Habit Formation in Fitness Apps",
+    "url": "https://doi.org/10.1145/3613904.3642276",
+    "field": "Human-Computer Interaction"
+  },
+  {
+    "id": 140,
+    "title": "Collaborative Annotation Tools for Student Research",
+    "url": "https://doi.org/10.1145/3491102.3517631",
+    "field": "Human-Computer Interaction"
+  },
+  {
+    "id": 141,
+    "title": "Inflation Expectations in Post-Pandemic Labor Markets",
+    "url": "https://doi.org/10.1016/j.jmoneco.2024.01.006",
+    "field": "Economics"
+  },
+  {
+    "id": 142,
+    "title": "Remote Work, Productivity, and Regional Wage Gaps",
+    "url": "https://doi.org/10.1257/aer.20231234",
+    "field": "Economics"
+  },
+  {
+    "id": 143,
+    "title": "Household Debt Dynamics and Interest Rate Shocks",
+    "url": "https://doi.org/10.1093/qje/qjad087",
+    "field": "Economics"
+  },
+  {
+    "id": 144,
+    "title": "Carbon Pricing and Consumer Substitution Behavior",
+    "url": "https://doi.org/10.1016/j.jeem.2024.102801",
+    "field": "Economics"
+  },
+  {
+    "id": 145,
+    "title": "Causal Inference in Education Subsidy Programs",
+    "url": "https://doi.org/10.3982/ECTA21109",
+    "field": "Economics"
+  },
+  {
+    "id": 146,
+    "title": "Neural Signatures of Working Memory Load",
+    "url": "https://doi.org/10.1016/j.neuron.2024.02.015",
+    "field": "Neuroscience"
+  },
+  {
+    "id": 147,
+    "title": "Sleep-Dependent Consolidation in Language Learning",
+    "url": "https://doi.org/10.1038/s41593-024-01588-4",
+    "field": "Neuroscience"
+  },
+  {
+    "id": 148,
+    "title": "fMRI Decoding of Naturalistic Decision Making",
+    "url": "https://doi.org/10.1016/j.cortex.2024.03.011",
+    "field": "Neuroscience"
+  },
+  {
+    "id": 149,
+    "title": "Closed-Loop Neurostimulation for Essential Tremor",
+    "url": "https://doi.org/10.1016/S1474-4422(24)00074-1",
+    "field": "Neuroscience"
+  },
+  {
+    "id": 150,
+    "title": "Cross-Species Analysis of Social Brain Networks",
+    "url": "https://doi.org/10.1016/j.tics.2024.01.004",
+    "field": "Neuroscience"
+  },
+  {
+    "id": 151,
+    "title": "Sim-to-Real Transfer for Warehouse Manipulation",
+    "url": "https://arxiv.org/abs/2402.08811",
+    "field": "Robotics"
+  },
+  {
+    "id": 152,
+    "title": "Adaptive Grasp Planning With Tactile Sensors",
+    "url": "https://doi.org/10.1109/TRO.2024.3372014",
+    "field": "Robotics"
+  },
+  {
+    "id": 153,
+    "title": "Multi-Robot Coordination in Dynamic Environments",
+    "url": "https://doi.org/10.1109/LRA.2024.3369918",
+    "field": "Robotics"
+  },
+  {
+    "id": 154,
+    "title": "Safe Navigation Policies for Sidewalk Delivery Robots",
+    "url": "https://doi.org/10.1109/ICRA57147.2024.10610592",
+    "field": "Robotics"
+  },
+  {
+    "id": 155,
+    "title": "Energy-Aware Path Planning for Autonomous Drones",
+    "url": "https://doi.org/10.1016/j.robot.2024.104425",
+    "field": "Robotics"
+  },
+  {
+    "id": 156,
+    "title": "Code-Switching Patterns in Bilingual Social Media",
+    "url": "https://doi.org/10.1162/tacl_a_00642",
+    "field": "Linguistics"
+  },
+  {
+    "id": 157,
+    "title": "Phonological Variation in Urban Youth Speech",
+    "url": "https://doi.org/10.1017/S0954394524000191",
+    "field": "Linguistics"
+  },
+  {
+    "id": 158,
+    "title": "Large Language Models for Morphological Analysis",
+    "url": "https://arxiv.org/abs/2404.07355",
+    "field": "Linguistics"
+  },
+  {
+    "id": 159,
+    "title": "Prosody Transfer in Neural Text-to-Speech",
+    "url": "https://doi.org/10.21437/Interspeech.2024-761",
+    "field": "Linguistics"
+  },
+  {
+    "id": 160,
+    "title": "Discourse Coherence in Multilingual Summarization",
+    "url": "https://doi.org/10.18653/v1/2024.acl-long.418",
+    "field": "Linguistics"
+  },
+  {
+    "id": 161,
+    "title": "Precision Irrigation Using Low-Cost Sensor Networks",
+    "url": "https://doi.org/10.1016/j.compag.2024.108410",
+    "field": "Agriculture"
+  },
+  {
+    "id": 162,
+    "title": "Crop Yield Prediction With Satellite Time Series",
+    "url": "https://doi.org/10.1016/j.rse.2024.114278",
+    "field": "Agriculture"
+  },
+  {
+    "id": 163,
+    "title": "Regenerative Tillage and Soil Carbon Sequestration",
+    "url": "https://doi.org/10.1016/j.agee.2024.108671",
+    "field": "Agriculture"
+  },
+  {
+    "id": 164,
+    "title": "Weed Detection in Row Crops Using Vision Transformers",
+    "url": "https://arxiv.org/abs/2403.11209",
+    "field": "Agriculture"
+  },
+  {
+    "id": 165,
+    "title": "Drought-Resilient Maize Varieties in Semi-Arid Regions",
+    "url": "https://doi.org/10.1093/jxb/erae051",
+    "field": "Agriculture"
+  },
+  {
+    "id": 166,
+    "title": "Characterizing Sub-Neptune Atmospheres With JWST",
+    "url": "https://doi.org/10.3847/2041-8213/ad2f19",
+    "field": "Astronomy"
+  },
+  {
+    "id": 167,
+    "title": "Fast Radio Burst Host Galaxies at Intermediate Redshift",
+    "url": "https://doi.org/10.1093/mnras/stae412",
+    "field": "Astronomy"
+  },
+  {
+    "id": 168,
+    "title": "Machine Learning Pipelines for Transient Detection",
+    "url": "https://arxiv.org/abs/2401.09920",
+    "field": "Astronomy"
+  },
+  {
+    "id": 169,
+    "title": "Dark Matter Halo Profiles in Dwarf Galaxies",
+    "url": "https://doi.org/10.3847/1538-4357/ad3b91",
+    "field": "Astronomy"
+  },
+  {
+    "id": 170,
+    "title": "Gravitational Wave Parameter Estimation With Neural Surrogates",
+    "url": "https://doi.org/10.1103/PhysRevD.109.083021",
+    "field": "Astronomy"
+  },
+  {
+    "id": 171,
+    "title": "Mindfulness Interventions for Undergraduate Stress",
+    "url": "https://doi.org/10.1037/hea0001314",
+    "field": "Psychology"
+  },
+  {
+    "id": 172,
+    "title": "Social Media Use and Adolescent Sleep Quality",
+    "url": "https://doi.org/10.1016/j.jadohealth.2024.01.014",
+    "field": "Psychology"
+  },
+  {
+    "id": 173,
+    "title": "Cognitive Load and Decision Fatigue in Hybrid Work",
+    "url": "https://doi.org/10.1037/xge0001498",
+    "field": "Psychology"
+  },
+  {
+    "id": 174,
+    "title": "Emotion Regulation Strategies in Online Learning",
+    "url": "https://doi.org/10.1016/j.lindif.2024.102385",
+    "field": "Psychology"
+  },
+  {
+    "id": 175,
+    "title": "Behavioral Nudges for Procrastination Reduction",
+    "url": "https://doi.org/10.1177/09567976241207321",
+    "field": "Psychology"
+  },
+  {
+    "id": 176,
+    "title": "Resilience Metrics in Semiconductor Supply Chains",
+    "url": "https://doi.org/10.1016/j.ijpe.2024.109211",
+    "field": "Supply Chain"
+  },
+  {
+    "id": 177,
+    "title": "Port Congestion Forecasting With AIS Data",
+    "url": "https://doi.org/10.1016/j.tranpol.2024.03.006",
+    "field": "Supply Chain"
+  },
+  {
+    "id": 178,
+    "title": "Cold-Chain Monitoring for Vaccine Logistics",
+    "url": "https://doi.org/10.1016/j.compind.2024.104751",
+    "field": "Supply Chain"
+  },
+  {
+    "id": 179,
+    "title": "Sustainable Sourcing Under Carbon Disclosure Rules",
+    "url": "https://doi.org/10.1016/j.jclepro.2024.141512",
+    "field": "Supply Chain"
+  },
+  {
+    "id": 180,
+    "title": "Inventory Optimization With Probabilistic Demand Shifts",
+    "url": "https://doi.org/10.1287/msom.2024.1267",
+    "field": "Supply Chain"
+  },
+  {
+    "id": 181,
+    "title": "Flexible Bioelectronic Patches for Cardiac Monitoring",
+    "url": "https://doi.org/10.1038/s41551-024-01192-3",
+    "field": "Biomedical Engineering"
+  },
+  {
+    "id": 182,
+    "title": "Microfluidic Platforms for Rapid Antimicrobial Testing",
+    "url": "https://doi.org/10.1016/j.bios.2024.116047",
+    "field": "Biomedical Engineering"
+  },
+  {
+    "id": 183,
+    "title": "Deep Learning Reconstruction in Low-Dose CT",
+    "url": "https://doi.org/10.1109/TMI.2024.3370510",
+    "field": "Biomedical Engineering"
+  },
+  {
+    "id": 184,
+    "title": "3D Bioprinting Scaffolds for Cartilage Repair",
+    "url": "https://doi.org/10.1016/j.biomaterials.2024.122579",
+    "field": "Biomedical Engineering"
+  },
+  {
+    "id": 185,
+    "title": "Wearable Tremor Quantification in Daily Living",
+    "url": "https://doi.org/10.1016/j.jneumeth.2024.110226",
+    "field": "Biomedical Engineering"
+  },
+  {
+    "id": 186,
+    "title": "Recyclable Polymers for Circular Electronics",
+    "url": "https://doi.org/10.1038/s41563-024-01872-6",
+    "field": "Materials Science"
+  },
+  {
+    "id": 187,
+    "title": "Perovskite Stability Under Real-World Humidity Cycles",
+    "url": "https://doi.org/10.1016/j.nanoen.2024.109482",
+    "field": "Materials Science"
+  },
+  {
+    "id": 188,
+    "title": "High-Entropy Alloys for Extreme Temperature Applications",
+    "url": "https://doi.org/10.1016/j.actamat.2024.119392",
+    "field": "Materials Science"
+  },
+  {
+    "id": 189,
+    "title": "Sustainable Cement Alternatives With Industrial Byproducts",
+    "url": "https://doi.org/10.1016/j.conbuildmat.2024.134721",
+    "field": "Materials Science"
+  },
+  {
+    "id": 190,
+    "title": "Nanostructured Coatings for Corrosion Resistance",
+    "url": "https://doi.org/10.1016/j.surfcoat.2024.130050",
+    "field": "Materials Science"
+  },
+  {
+    "id": 191,
+    "title": "Civic Participation Trends in Digital Municipal Platforms",
+    "url": "https://doi.org/10.1177/08997640241207108",
+    "field": "Sociology"
+  },
+  {
+    "id": 192,
+    "title": "Algorithmic Management and Worker Autonomy",
+    "url": "https://doi.org/10.1177/00197939241201974",
+    "field": "Sociology"
+  },
+  {
+    "id": 193,
+    "title": "Neighborhood Trust and Disaster Recovery Outcomes",
+    "url": "https://doi.org/10.1111/1468-4446.13072",
+    "field": "Sociology"
+  },
+  {
+    "id": 194,
+    "title": "Higher Education Access Across Rural Communities",
+    "url": "https://doi.org/10.1177/00380407241205688",
+    "field": "Sociology"
+  },
+  {
+    "id": 195,
+    "title": "Online Community Norms and Moderation Legitimacy",
+    "url": "https://doi.org/10.1177/14614448241206411",
+    "field": "Sociology"
+  },
+  {
+    "id": 196,
+    "title": "Watershed Nutrient Modeling for Lake Restoration",
+    "url": "https://doi.org/10.1016/j.jhydrol.2024.131205",
+    "field": "Water Resources"
+  },
+  {
+    "id": 197,
+    "title": "Leak Detection in Urban Water Distribution Networks",
+    "url": "https://doi.org/10.1061/JWEMD4.WRENG-6221",
+    "field": "Water Resources"
+  },
+  {
+    "id": 198,
+    "title": "Groundwater Recharge Under Managed Aquifer Systems",
+    "url": "https://doi.org/10.1016/j.envsoft.2024.106012",
+    "field": "Water Resources"
+  },
+  {
+    "id": 199,
+    "title": "Floodplain Restoration and Biodiversity Co-Benefits",
+    "url": "https://doi.org/10.1016/j.scitotenv.2024.171214",
+    "field": "Water Resources"
+  },
+  {
+    "id": 200,
+    "title": "Real-Time River Forecasting With Hybrid Hydrologic Models",
+    "url": "https://doi.org/10.1016/j.jhydrol.2024.131604",
+    "field": "Water Resources"
+  }
+]
