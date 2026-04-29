@@ -15,10 +15,18 @@ export function getAllFields(): string[] {
 export function filterRawPapers(searchTerm: string, selectedFields: string[]) {
   const normalizedSearch = searchTerm.toLowerCase().trim();
 
-  return paperBank.filter((paper) => {
+  return paperBank
+    .filter((paper) => {
+      const authorBlob = (paper.authors ?? []).join(" ").toLowerCase();
+      const abstract = (paper.abstract ?? "").toLowerCase();
+      const venue = (paper.venue ?? "").toLowerCase();
+
     const matchesSearch =
       paper.title.toLowerCase().includes(normalizedSearch) ||
-      paper.field.toLowerCase().includes(normalizedSearch);
+        paper.field.toLowerCase().includes(normalizedSearch) ||
+        authorBlob.includes(normalizedSearch) ||
+        abstract.includes(normalizedSearch) ||
+        venue.includes(normalizedSearch);
 
     if (!matchesSearch) {
       return false;
@@ -28,6 +36,7 @@ export function filterRawPapers(searchTerm: string, selectedFields: string[]) {
       return true;
     }
 
-    return selectedFields.includes(paper.field);
-  });
+      return selectedFields.includes(paper.field);
+    })
+    .sort((a, b) => (b.year ?? 0) - (a.year ?? 0));
 }

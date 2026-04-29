@@ -63,16 +63,29 @@ export default function RawExplorePage() {
   }, [finalizeSession]);
 
   return (
-    <main className="space-y-4">
-      <h2 className="text-lg font-semibold text-accent">Explore (Raw Mode)</h2>
-      <p className="text-sm opacity-80">
-        Search papers and use field toggles to narrow options.
-      </p>
+    <main className="space-y-6">
+      <section className="glass-panel p-5 fade-up-delay-2">
+        <h2 className="section-title">Explore (Raw Mode)</h2>
+        <p className="section-subtitle mt-2">
+          Search directly through the full catalog, switch fields, and discover ideas
+          on your own terms.
+        </p>
 
-      <div className="flex flex-wrap items-center gap-3">
+        <div className="mt-4 flex flex-wrap items-center gap-3">
+          <p className="rounded-full bg-amber-50 px-3 py-1 text-xs font-medium text-amber-800">
+            {filteredPapers.length} papers found
+          </p>
+          <p className="rounded-full bg-cyan-50 px-3 py-1 text-xs font-medium text-cyan-800">
+            Paper clicks: {paperClicks}
+          </p>
+        </div>
+      </section>
+
+      <section className="glass-panel p-5 fade-up-delay-3">
+        <div className="flex flex-wrap items-center gap-3">
         <input
-          className="w-full rounded border border-black/20 px-3 py-2 sm:max-w-md dark:border-white/20"
-          placeholder="Search papers..."
+          className="fancy-input sm:max-w-lg"
+          placeholder="Search title, field, abstract, venue, or author..."
           value={searchTerm}
           onChange={(event) => setSearchTerm(event.target.value)}
         />
@@ -82,45 +95,50 @@ export default function RawExplorePage() {
             router.push("/results");
           }}
         />
-      </div>
+        </div>
 
-      <div className="flex flex-wrap gap-2">
-        {allFields.map((field) => {
-          const active = selectedFields.includes(field);
-          return (
-            <button
-              key={field}
-              className={`rounded border px-3 py-1 text-sm ${
-                active
-                  ? "border-accent bg-accent text-black"
-                  : "border-black/20 dark:border-white/20"
-              }`}
-              onClick={() =>
-                setSelectedFields((current) =>
-                  current.includes(field)
-                    ? current.filter((item) => item !== field)
-                    : [...current, field],
-                )
-              }
-            >
-              {field}
-            </button>
-          );
-        })}
-      </div>
+        <div className="mt-4 flex flex-wrap gap-2">
+          {allFields.map((field) => {
+            const active = selectedFields.includes(field);
+            return (
+              <button
+                key={field}
+                className={`rounded-full border px-3 py-1.5 text-xs font-medium sm:text-sm ${
+                  active
+                    ? "border-accent bg-accent text-white"
+                    : "border-slate-200 bg-white text-slate-700 hover:border-accent hover:text-accent"
+                }`}
+                onClick={() =>
+                  setSelectedFields((current) =>
+                    current.includes(field)
+                      ? current.filter((item) => item !== field)
+                      : [...current, field],
+                  )
+                }
+              >
+                {field}
+              </button>
+            );
+          })}
+        </div>
+      </section>
 
-      <p className="text-sm opacity-80">Paper clicks: {paperClicks}</p>
-
-      <ul className="space-y-2">
+      <section className="grid gap-3">
         {filteredPapers.map((paper) => (
-          <li key={paper.id}>
-            <PaperCard
-              paper={paper}
-              onPaperClick={() => setPaperClicks((value) => value + 1)}
-            />
-          </li>
+          <PaperCard
+            key={paper.id}
+            paper={paper}
+            onPaperClick={() => setPaperClicks((value) => value + 1)}
+          />
         ))}
-      </ul>
+      </section>
+
+      {filteredPapers.length === 0 && (
+        <div className="rounded-2xl border border-dashed border-slate-300 bg-white/80 p-8 text-center text-sm text-slate-600">
+          No papers match this search yet. Try fewer keywords or clear some field
+          filters.
+        </div>
+      )}
     </main>
   );
 }

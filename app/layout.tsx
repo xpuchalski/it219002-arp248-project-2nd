@@ -1,21 +1,22 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { IBM_Plex_Mono, Space_Grotesk } from "next/font/google";
 import Link from "next/link";
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+const spaceGrotesk = Space_Grotesk({
+  variable: "--font-space-grotesk",
   subsets: ["latin"],
 });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
+const ibmPlexMono = IBM_Plex_Mono({
+  variable: "--font-ibm-plex-mono",
+  weight: ["400", "500"],
   subsets: ["latin"],
 });
 
 export const metadata: Metadata = {
-  title: "Research Topic Discovery Prototype",
-  description: "Compare raw browsing with guided keyword filtering",
+  title: "Research Topic Studio",
+  description: "Explore and compare raw browsing versus guided recommendation.",
 };
 
 export default function RootLayout({
@@ -26,25 +27,48 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        className={`${spaceGrotesk.variable} ${ibmPlexMono.variable} antialiased`}
       >
-        <div className="mx-auto max-w-6xl p-6">
-          <header className="mb-6 flex flex-wrap items-center justify-between gap-4 border-b border-accent/30 pb-4">
-            <h1 className="text-xl font-semibold text-accent">Research Topic Explorer</h1>
-            <nav className="flex gap-4 text-sm">
-              <Link className="font-medium text-accent hover:underline" href="/">
+        <div className="mx-auto max-w-6xl px-4 py-6 sm:px-6 sm:py-8">
+          <header className="glass-panel mb-8 flex flex-wrap items-center justify-between gap-4 p-4 sm:p-6 fade-up">
+            <div>
+              <p className="text-xs font-medium uppercase tracking-[0.26em] text-slate-500">
+                IT219 Prototype
+              </p>
+              <h1 className="text-xl font-bold tracking-tight text-slate-900 sm:text-2xl">
+                Research Topic Studio
+              </h1>
+            </div>
+            <nav className="flex flex-wrap gap-2 text-sm">
+              <Link
+                className="rounded-full border border-slate-200 bg-white px-4 py-2 font-medium text-slate-700 hover:border-accent hover:text-accent"
+                href="/"
+              >
                 Explore
               </Link>
-              <Link className="font-medium text-accent hover:underline" href="/guided">
+              <Link
+                className="rounded-full border border-slate-200 bg-white px-4 py-2 font-medium text-slate-700 hover:border-accent hover:text-accent"
+                href="/guided"
+              >
                 Guided Explore
               </Link>
-              <Link className="font-medium text-accent hover:underline" href="/results">
+              <Link
+                className="rounded-full border border-slate-200 bg-white px-4 py-2 font-medium text-slate-700 hover:border-accent hover:text-accent"
+                href="/results"
+              >
                 Results
               </Link>
             </nav>
           </header>
-          <p>Many people have not discovered the full potential of research topic exploration, many students struggle to find relevant information efficiently, many more struggle even to find a research topic. This prototype aims to address these challenges by providing a guided approach to exploring research topics, by cataloguing a wide range of topics, that hope to pique your interest for your upcoming projects.</p>
-          <hr className="my-4 border-accent/30" />
+
+          <section className="glass-panel mb-8 p-5 fade-up-delay-1">
+            <p className="text-sm leading-relaxed text-slate-700 sm:text-base">
+              Discover your next research direction faster. Compare how free-form
+              browsing performs against an assistant-guided flow, then review your
+              outcomes in a clean dashboard.
+            </p>
+          </section>
+
           {children}
         </div>
       </body>

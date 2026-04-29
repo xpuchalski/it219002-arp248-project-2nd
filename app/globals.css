@@ -3,19 +3,90 @@
 @tailwind utilities;
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --background: #f5f7f4;
+  --surface: #ffffff;
+  --foreground: #142129;
+  --muted: #506470;
+  --accent: #0e8f8b;
+  --accent-soft: #d6f4f2;
+  --highlight: #f5aa59;
+  --ring: rgba(14, 143, 139, 0.34);
 }
 
 body {
-  background: var(--background);
+  background:
+    radial-gradient(circle at 10% 20%, #d2ece9 0, transparent 30%),
+    radial-gradient(circle at 90% 10%, #ffe8cf 0, transparent 30%),
+    linear-gradient(155deg, #f7faf8 0%, #ecf2ef 60%, #e4ece9 100%);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-space-grotesk), "Segoe UI", sans-serif;
+  min-height: 100vh;
+}
+
+a,
+button,
+input {
+  transition: all 180ms ease;
+}
+
+::selection {
+  background: var(--accent-soft);
+  color: #084643;
+}
+
+@layer components {
+  .glass-panel {
+    @apply rounded-2xl border border-white/60 bg-white/75 shadow-lg backdrop-blur;
+  }
+
+  .section-title {
+    @apply text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl;
+  }
+
+  .section-subtitle {
+    @apply text-sm leading-relaxed text-slate-600 sm:text-base;
+  }
+
+  .fancy-input {
+    @apply w-full rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm text-slate-800 shadow-sm outline-none;
+  }
+
+  .fancy-input:focus {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 4px var(--ring);
+  }
+
+  .pill {
+    @apply rounded-full border px-3 py-1 text-xs font-medium;
+  }
+}
+
+@layer utilities {
+  .fade-up {
+    animation: fadeUp 500ms ease both;
+  }
+
+  .fade-up-delay-1 {
+    animation: fadeUp 500ms ease 100ms both;
+  }
+
+  .fade-up-delay-2 {
+    animation: fadeUp 500ms ease 200ms both;
+  }
+
+  .fade-up-delay-3 {
+    animation: fadeUp 500ms ease 300ms both;
+  }
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }

@@ -121,45 +121,58 @@ export default function GuidedExplorePage() {
   }, [finalizeSession]);
 
   return (
-    <main className="space-y-4">
-      <h2 className="text-lg font-semibold text-accent">Guided Explore</h2>
-      <p className="text-sm opacity-80">
-        Chat with the assistant to find one paper/topic recommendation from the dataset.
-      </p>
+    <main className="space-y-6">
+      <section className="glass-panel p-5 fade-up-delay-2">
+        <h2 className="section-title">Guided Explore</h2>
+        <p className="section-subtitle mt-2">
+          Describe your interests in plain language and get one focused paper
+          recommendation.
+        </p>
 
-      <div className="flex flex-wrap items-center gap-3">
+        <div className="mt-4 flex flex-wrap items-center gap-3">
         <FoundTopicButton
           onClick={() => {
             finalizeSession(true);
             router.push("/results");
           }}
         />
-      </div>
+        <p className="rounded-full bg-cyan-50 px-3 py-1 text-xs font-medium text-cyan-800">
+          Paper clicks: {paperClicks}
+        </p>
+        </div>
+      </section>
 
       <div className="grid gap-4 md:grid-cols-2">
-        <section className="rounded border border-black/10 p-4 dark:border-white/20">
-          <h3 className="mb-3 font-medium">Chatbot</h3>
-          <div className="mb-3 h-80 overflow-y-auto rounded border border-black/10 p-3 text-sm dark:border-white/20">
+        <section className="glass-panel p-4 fade-up-delay-3">
+          <h3 className="mb-3 text-lg font-semibold text-slate-900">Chat Assistant</h3>
+          <div className="mb-3 h-80 overflow-y-auto rounded-xl border border-slate-200 bg-white p-3 text-sm">
             {messages.map((message, index) => (
-              <div key={`${message.role}-${index}`} className="mb-2">
-                <span className="font-medium">
-                  {message.role === "assistant" ? "Bot" : "You"}:
+              <div
+                key={`${message.role}-${index}`}
+                className={`mb-3 rounded-lg p-2 ${
+                  message.role === "assistant"
+                    ? "bg-slate-50 text-slate-700"
+                    : "bg-cyan-50 text-slate-800"
+                }`}
+              >
+                <span className="font-semibold">
+                  {message.role === "assistant" ? "Assistant" : "You"}:
                 </span>{" "}
                 <span>{message.content}</span>
               </div>
             ))}
-            {isLoading && <p className="text-sm opacity-70">Bot is thinking...</p>}
+            {isLoading && <p className="text-sm text-slate-500">Assistant is thinking...</p>}
           </div>
 
           <form className="flex gap-2" onSubmit={handleSubmit}>
             <input
-              className="w-full rounded border border-black/20 px-3 py-2 dark:border-white/20"
-              placeholder="Describe your research interest..."
+              className="fancy-input"
+              placeholder="Example: sustainable architecture and heat islands"
               value={draft}
               onChange={(event) => setDraft(event.target.value)}
             />
             <button
-              className="rounded border border-accent px-3 py-2 text-sm text-accent"
+              className="rounded-xl bg-slate-900 px-4 py-2 text-sm font-medium text-white hover:bg-slate-800 disabled:cursor-not-allowed disabled:opacity-60"
               type="submit"
               disabled={isLoading}
             >
@@ -168,11 +181,11 @@ export default function GuidedExplorePage() {
           </form>
         </section>
 
-        <section className="rounded border border-black/10 p-4 dark:border-white/20">
-          <h3 className="mb-3 font-medium">Recommended Paper</h3>
+        <section className="glass-panel p-4 fade-up-delay-3">
+          <h3 className="mb-3 text-lg font-semibold text-slate-900">Recommended Paper</h3>
           {!recommendedPaper && (
-            <p className="text-sm opacity-80">
-              Ask the chatbot a question to receive a paper recommendation.
+            <p className="rounded-xl border border-dashed border-slate-300 bg-white p-4 text-sm text-slate-600">
+              Ask the assistant a question to receive a recommendation.
             </p>
           )}
           {recommendedPaper && (
@@ -181,7 +194,6 @@ export default function GuidedExplorePage() {
               onPaperClick={() => setPaperClicks((value) => value + 1)}
             />
           )}
-          <p className="mt-4 text-sm opacity-80">Paper clicks: {paperClicks}</p>
         </section>
       </div>
     </main>

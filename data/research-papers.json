@@ -1198,5 +1198,645 @@
     "title": "Real-Time River Forecasting With Hybrid Hydrologic Models",
     "url": "https://doi.org/10.1016/j.jhydrol.2024.131604",
     "field": "Water Resources"
+  },
+  {
+    "id": 201,
+    "title": "Slime Mold-Inspired Routing for Urban Logistics",
+    "url": "https://arxiv.org/abs/2408.01892",
+    "field": "Complex Systems",
+    "authors": [
+      "Nora Watanabe",
+      "Jamal Ibrahim"
+    ],
+    "year": 2024,
+    "venue": "arXiv",
+    "abstract": "Uses Physarum-inspired network adaptation to optimize last-mile delivery routes under congestion shocks.",
+    "methodology": "simulation + graph optimization",
+    "difficulty": "Intermediate",
+    "citedBy": 18
+  },
+  {
+    "id": 202,
+    "title": "Acoustic Monitoring of Coral Reef Recovery After Bleaching",
+    "url": "https://doi.org/10.1016/j.ecolind.2024.111402",
+    "field": "Marine Biology",
+    "authors": [
+      "Paula Mendes",
+      "Ishaan Nair"
+    ],
+    "year": 2024,
+    "venue": "Ecological Indicators",
+    "abstract": "Evaluates whether passive reef soundscapes can track biodiversity recovery in post-bleaching zones.",
+    "methodology": "field study + signal analysis",
+    "difficulty": "Intermediate",
+    "citedBy": 27
+  },
+  {
+    "id": 203,
+    "title": "Urban Night Sky Brightness and Insect Pollinator Decline",
+    "url": "https://doi.org/10.1111/1365-2664.14587",
+    "field": "Ecology",
+    "authors": [
+      "L. Carter",
+      "M. Dufour"
+    ],
+    "year": 2024,
+    "venue": "Journal of Applied Ecology",
+    "abstract": "Quantifies links between artificial light at night and seasonal pollinator visitation rates.",
+    "methodology": "remote sensing + longitudinal survey",
+    "difficulty": "Beginner",
+    "citedBy": 39
+  },
+  {
+    "id": 204,
+    "title": "Emotion-Aware Music Generation for Study Sessions",
+    "url": "https://arxiv.org/abs/2405.08211",
+    "field": "Music Technology",
+    "authors": [
+      "Eunji Park",
+      "S. Alvarez"
+    ],
+    "year": 2024,
+    "venue": "arXiv",
+    "abstract": "Generates adaptive lo-fi and ambient tracks conditioned on self-reported cognitive load.",
+    "methodology": "multimodal generative modeling",
+    "difficulty": "Intermediate",
+    "citedBy": 14
+  },
+  {
+    "id": 205,
+    "title": "Ancient Trade Routes Reconstructed with Isotope Fingerprints",
+    "url": "https://doi.org/10.1038/s41559-024-02341-1",
+    "field": "Archaeology",
+    "authors": [
+      "Giulia Romano",
+      "H. El-Khatib"
+    ],
+    "year": 2024,
+    "venue": "Nature Ecology & Evolution",
+    "abstract": "Combines strontium isotope analysis and Bayesian mixing models to infer Bronze Age exchange networks.",
+    "methodology": "lab analysis + Bayesian inference",
+    "difficulty": "Advanced",
+    "citedBy": 22
+  },
+  {
+    "id": 206,
+    "title": "Detecting Deepfake Speech in Low-Resource Languages",
+    "url": "https://arxiv.org/abs/2406.12074",
+    "field": "Speech Processing",
+    "authors": [
+      "R. Banerjee",
+      "Z. Kone"
+    ],
+    "year": 2024,
+    "venue": "arXiv",
+    "abstract": "Benchmarks self-supervised acoustic features for anti-spoofing in five low-resource languages.",
+    "methodology": "benchmarking + representation learning",
+    "difficulty": "Intermediate",
+    "citedBy": 31
+  },
+  {
+    "id": 207,
+    "title": "The Microbiome of Fermented Cacao in Craft Chocolate",
+    "url": "https://doi.org/10.1016/j.fm.2024.104677",
+    "field": "Food Science",
+    "authors": [
+      "Ana Villalobos",
+      "T. Jensen"
+    ],
+    "year": 2024,
+    "venue": "Food Microbiology",
+    "abstract": "Profiles microbial succession and flavor compound formation during controlled cacao fermentation.",
+    "methodology": "metagenomics + flavor chemistry",
+    "difficulty": "Intermediate",
+    "citedBy": 13
+  },
+  {
+    "id": 208,
+    "title": "Personal Knowledge Graphs for Graduate Literature Review",
+    "url": "https://doi.org/10.1145/3624739.3624758",
+    "field": "Information Science",
+    "authors": [
+      "M. Patel",
+      "R. Schmidt"
+    ],
+    "year": 2024,
+    "venue": "JCDL",
+    "abstract": "Studies whether personal citation graphs improve synthesis quality and reduce topic drift.",
+    "methodology": "mixed-method user study",
+    "difficulty": "Beginner",
+    "citedBy": 11
+  },
+  {
+    "id": 209,
+    "title": "Probabilistic Forecasting of Campus Shuttle Demand",
+    "url": "https://doi.org/10.1016/j.trc.2024.104801",
+    "field": "Transportation",
+    "authors": [
+      "Devon Kim",
+      "A. Lopez"
+    ],
+    "year": 2024,
+    "venue": "Transportation Research Part C",
+    "abstract": "Builds calibrated demand forecasts for university transit systems using weather and event signals.",
+    "methodology": "time-series + uncertainty modeling",
+    "difficulty": "Intermediate",
+    "citedBy": 19
+  },
+  {
+    "id": 210,
+    "title": "AI-Assisted Discovery of Polymer Electrolytes for Sodium Batteries",
+    "url": "https://doi.org/10.1038/s41560-024-01590-2",
+    "field": "Materials Science",
+    "authors": [
+      "K. Bhandari",
+      "J. Ochoa"
+    ],
+    "year": 2024,
+    "venue": "Nature Energy",
+    "abstract": "Combines active learning and lab validation to accelerate sodium-ion electrolyte screening.",
+    "methodology": "active learning + experimental validation",
+    "difficulty": "Advanced",
+    "citedBy": 44
+  },
+  {
+    "id": 211,
+    "title": "Texting Cadence as a Proxy for Student Burnout",
+    "url": "https://doi.org/10.1016/j.chb.2024.108301",
+    "field": "Psychology",
+    "authors": [
+      "I. Novak",
+      "S. Brooks"
+    ],
+    "year": 2024,
+    "venue": "Computers in Human Behavior",
+    "abstract": "Explores how communication rhythm shifts align with burnout trajectories during exam periods.",
+    "methodology": "digital phenotyping",
+    "difficulty": "Beginner",
+    "citedBy": 8
+  },
+  {
+    "id": 212,
+    "title": "Birdsong Segmentation with Tiny Transformers on Edge Devices",
+    "url": "https://arxiv.org/abs/2404.03192",
+    "field": "Bioacoustics",
+    "authors": [
+      "P. Das",
+      "Leah Connors"
+    ],
+    "year": 2024,
+    "venue": "arXiv",
+    "abstract": "Introduces low-parameter transformer models for near-real-time birdsong segmentation in the field.",
+    "methodology": "embedded ML",
+    "difficulty": "Intermediate",
+    "citedBy": 26
+  },
+  {
+    "id": 213,
+    "title": "How Queue Design Changes Museum Experience",
+    "url": "https://doi.org/10.1177/00472875241207165",
+    "field": "Service Design",
+    "authors": [
+      "M. Alvarado",
+      "Y. Cho"
+    ],
+    "year": 2024,
+    "venue": "Journal of Travel Research",
+    "abstract": "Compares serpentine, timed-entry, and distributed queue systems on visitor sentiment and dwell time.",
+    "methodology": "field experiment",
+    "difficulty": "Beginner",
+    "citedBy": 7
+  },
+  {
+    "id": 214,
+    "title": "Topology Optimization for 3D-Printed Prosthetic Sockets",
+    "url": "https://doi.org/10.1016/j.addma.2024.104331",
+    "field": "Biomedical Engineering",
+    "authors": [
+      "S. Rahman",
+      "Elena Cruz"
+    ],
+    "year": 2024,
+    "venue": "Additive Manufacturing",
+    "abstract": "Uses patient-specific load maps to optimize lightweight prosthetic socket geometries.",
+    "methodology": "finite element analysis + additive manufacturing",
+    "difficulty": "Advanced",
+    "citedBy": 21
+  },
+  {
+    "id": 215,
+    "title": "Modeling Basketball Spacing with Voronoi Possession Maps",
+    "url": "https://arxiv.org/abs/2402.11330",
+    "field": "Sports Analytics",
+    "authors": [
+      "D. Murray",
+      "T. Okafor"
+    ],
+    "year": 2024,
+    "venue": "MIT Sloan Sports Analytics",
+    "abstract": "Presents spatial metrics linking player spacing decisions to expected possession value.",
+    "methodology": "computer vision + spatial modeling",
+    "difficulty": "Intermediate",
+    "citedBy": 32
+  },
+  {
+    "id": 216,
+    "title": "Volcanic Ash Drift Prediction with Physics-Informed Neural Nets",
+    "url": "https://doi.org/10.1029/2024JB030114",
+    "field": "Geophysics",
+    "authors": [
+      "A. Serrano",
+      "Q. Li"
+    ],
+    "year": 2024,
+    "venue": "Journal of Geophysical Research: Solid Earth",
+    "abstract": "Integrates transport equations into neural surrogates for rapid ash plume forecasting.",
+    "methodology": "physics-informed machine learning",
+    "difficulty": "Advanced",
+    "citedBy": 17
+  },
+  {
+    "id": 217,
+    "title": "Improvisation and Cognitive Flexibility in Jazz Ensembles",
+    "url": "https://doi.org/10.1093/scan/nsae041",
+    "field": "Neuroscience",
+    "authors": [
+      "C. Hernandez",
+      "P. Gupta"
+    ],
+    "year": 2024,
+    "venue": "Social Cognitive and Affective Neuroscience",
+    "abstract": "Examines neural markers of flexibility in live improvisational performance contexts.",
+    "methodology": "EEG + behavioral coding",
+    "difficulty": "Intermediate",
+    "citedBy": 9
+  },
+  {
+    "id": 218,
+    "title": "Robust OCR for Handwritten Lab Notebooks",
+    "url": "https://arxiv.org/abs/2407.05226",
+    "field": "Document AI",
+    "authors": [
+      "J. Meyer",
+      "S. Pradhan"
+    ],
+    "year": 2024,
+    "venue": "arXiv",
+    "abstract": "Introduces a domain-adapted OCR pipeline for messy scientific handwriting and diagrams.",
+    "methodology": "vision-language modeling",
+    "difficulty": "Intermediate",
+    "citedBy": 12
+  },
+  {
+    "id": 219,
+    "title": "Passive Cooling Retrofits for Mid-Century Apartments",
+    "url": "https://doi.org/10.1016/j.buildenv.2024.111291",
+    "field": "Architecture",
+    "authors": [
+      "L. Adebayo",
+      "K. Tran"
+    ],
+    "year": 2024,
+    "venue": "Building and Environment",
+    "abstract": "Compares facade and ventilation retrofit bundles under escalating heatwave scenarios.",
+    "methodology": "building simulation",
+    "difficulty": "Beginner",
+    "citedBy": 16
+  },
+  {
+    "id": 220,
+    "title": "Open-Source Hardware for Neighborhood Air Quality Sensing",
+    "url": "https://doi.org/10.1016/j.envsoft.2024.106318",
+    "field": "Environmental Engineering",
+    "authors": [
+      "M. Zepeda",
+      "A. Wallace"
+    ],
+    "year": 2024,
+    "venue": "Environmental Modelling & Software",
+    "abstract": "Validates low-cost particulate sensing networks in high-traffic corridors.",
+    "methodology": "sensor calibration + field deployment",
+    "difficulty": "Beginner",
+    "citedBy": 24
+  },
+  {
+    "id": 221,
+    "title": "Reinforcement Learning for Adaptive Traffic Signal Timing",
+    "url": "https://doi.org/10.1109/TITS.2024.3371022",
+    "field": "Transportation",
+    "authors": [
+      "Y. Song",
+      "N. Perkins"
+    ],
+    "year": 2024,
+    "venue": "IEEE T-ITS",
+    "abstract": "Evaluates sample-efficient RL controllers under nonstationary commute patterns.",
+    "methodology": "multi-agent reinforcement learning",
+    "difficulty": "Advanced",
+    "citedBy": 41
+  },
+  {
+    "id": 222,
+    "title": "Internet Meme Lifecycles Across Platforms",
+    "url": "https://doi.org/10.1177/14614448241209371",
+    "field": "Digital Culture",
+    "authors": [
+      "R. Flores",
+      "J. Kim"
+    ],
+    "year": 2024,
+    "venue": "New Media & Society",
+    "abstract": "Traces meme mutation, context collapse, and platform transfer over six-month windows.",
+    "methodology": "network analysis + qualitative coding",
+    "difficulty": "Beginner",
+    "citedBy": 6
+  },
+  {
+    "id": 223,
+    "title": "TinyML Soil Sensors for Smallholder Farms",
+    "url": "https://doi.org/10.1016/j.compag.2024.108901",
+    "field": "Agriculture",
+    "authors": [
+      "E. Mwangi",
+      "T. Romano"
+    ],
+    "year": 2024,
+    "venue": "Computers and Electronics in Agriculture",
+    "abstract": "Demonstrates low-power soil diagnostics for irrigation recommendations offline.",
+    "methodology": "embedded systems + agronomy",
+    "difficulty": "Intermediate",
+    "citedBy": 15
+  },
+  {
+    "id": 224,
+    "title": "Digital Twins for Historic Building Preservation",
+    "url": "https://doi.org/10.1016/j.autcon.2024.105287",
+    "field": "Urban Planning",
+    "authors": [
+      "P. Laurent",
+      "N. Davis"
+    ],
+    "year": 2024,
+    "venue": "Automation in Construction",
+    "abstract": "Builds a BIM-linked digital twin workflow for maintenance planning in heritage districts.",
+    "methodology": "3D reconstruction + lifecycle modeling",
+    "difficulty": "Intermediate",
+    "citedBy": 20
+  },
+  {
+    "id": 225,
+    "title": "The Return of Analog: Why Students Buy Paper Planners",
+    "url": "https://doi.org/10.1016/j.lindif.2024.102512",
+    "field": "Education Technology",
+    "authors": [
+      "R. Steele",
+      "J. Mendez"
+    ],
+    "year": 2024,
+    "venue": "Learning and Individual Differences",
+    "abstract": "Investigates planning behavior and cognitive load when digital reminders are saturated.",
+    "methodology": "survey + diary study",
+    "difficulty": "Beginner",
+    "citedBy": 5
+  },
+  {
+    "id": 226,
+    "title": "Micro-Doppler Radar for Fall Detection in Elder Care",
+    "url": "https://doi.org/10.1109/JBHI.2024.3367784",
+    "field": "Healthcare Technology",
+    "authors": [
+      "S. Kimani",
+      "F. Ortega"
+    ],
+    "year": 2024,
+    "venue": "IEEE Journal of Biomedical and Health Informatics",
+    "abstract": "Compares privacy-preserving radar sensing against camera-based fall detection systems.",
+    "methodology": "signal processing + classifier evaluation",
+    "difficulty": "Intermediate",
+    "citedBy": 34
+  },
+  {
+    "id": 227,
+    "title": "Graph-Based Recommendation for Interdisciplinary Reading Lists",
+    "url": "https://arxiv.org/abs/2409.04408",
+    "field": "Information Science",
+    "authors": [
+      "H. Iqbal",
+      "M. Osei"
+    ],
+    "year": 2024,
+    "venue": "arXiv",
+    "abstract": "Suggests stepping-stone papers that bridge disciplinary jargon gaps for novice researchers.",
+    "methodology": "heterogeneous graph learning",
+    "difficulty": "Intermediate",
+    "citedBy": 10
+  },
+  {
+    "id": 228,
+    "title": "Mycelium Composites for Biodegradable Packaging",
+    "url": "https://doi.org/10.1016/j.jclepro.2024.142091",
+    "field": "Sustainable Design",
+    "authors": [
+      "L. Nyong",
+      "S. Patel"
+    ],
+    "year": 2024,
+    "venue": "Journal of Cleaner Production",
+    "abstract": "Benchmarks fungal composite packaging against conventional petrochemical foams.",
+    "methodology": "materials characterization",
+    "difficulty": "Beginner",
+    "citedBy": 28
+  },
+  {
+    "id": 229,
+    "title": "Gesture-Based Coding Education in Middle School",
+    "url": "https://doi.org/10.1016/j.compedu.2024.105244",
+    "field": "Education Technology",
+    "authors": [
+      "B. Harrington",
+      "Y. Lin"
+    ],
+    "year": 2024,
+    "venue": "Computers & Education",
+    "abstract": "Tests embodied interaction modules for introducing loops and conditionals.",
+    "methodology": "classroom quasi-experiment",
+    "difficulty": "Beginner",
+    "citedBy": 9
+  },
+  {
+    "id": 230,
+    "title": "Latent Space Cartography for Creative Writing Prompts",
+    "url": "https://arxiv.org/abs/2403.10411",
+    "field": "Computational Creativity",
+    "authors": [
+      "K. Zhang",
+      "A. Rivera"
+    ],
+    "year": 2024,
+    "venue": "arXiv",
+    "abstract": "Maps semantic neighborhoods to generate coherent but surprising writing prompts.",
+    "methodology": "embedding analysis + human evaluation",
+    "difficulty": "Intermediate",
+    "citedBy": 13
+  },
+  {
+    "id": 231,
+    "title": "Household Energy Routines and Peak Load Shifting",
+    "url": "https://doi.org/10.1016/j.enpol.2024.114005",
+    "field": "Renewable Energy",
+    "authors": [
+      "C. Wu",
+      "M. Dawson"
+    ],
+    "year": 2024,
+    "venue": "Energy Policy",
+    "abstract": "Analyzes behavioral interventions for reducing evening residential load peaks.",
+    "methodology": "smart meter analysis + RCT",
+    "difficulty": "Intermediate",
+    "citedBy": 23
+  },
+  {
+    "id": 232,
+    "title": "Open Benchmark for AI-Generated Citation Errors",
+    "url": "https://arxiv.org/abs/2407.09165",
+    "field": "AI Ethics",
+    "authors": [
+      "G. Howard",
+      "S. Imani"
+    ],
+    "year": 2024,
+    "venue": "arXiv",
+    "abstract": "Introduces a benchmark for evaluating fabricated references in long-form model outputs.",
+    "methodology": "benchmark design + evaluation",
+    "difficulty": "Beginner",
+    "citedBy": 30
+  },
+  {
+    "id": 233,
+    "title": "Measuring Trust Repair After Data Breaches in Schools",
+    "url": "https://doi.org/10.1016/j.chb.2024.108334",
+    "field": "Cybersecurity",
+    "authors": [
+      "F. Ncube",
+      "H. Park"
+    ],
+    "year": 2024,
+    "venue": "Computers in Human Behavior",
+    "abstract": "Tracks trust recovery trajectories following district-wide credential compromise incidents.",
+    "methodology": "longitudinal survey + causal modeling",
+    "difficulty": "Intermediate",
+    "citedBy": 12
+  },
+  {
+    "id": 234,
+    "title": "Low-Cost Spectroscopy for Detecting Counterfeit Medicines",
+    "url": "https://doi.org/10.1016/j.ijpharm.2024.124071",
+    "field": "Public Health",
+    "authors": [
+      "A. Diallo",
+      "K. Price"
+    ],
+    "year": 2024,
+    "venue": "International Journal of Pharmaceutics",
+    "abstract": "Assesses field-ready spectroscopy pipelines for medicine authenticity screening.",
+    "methodology": "instrument validation",
+    "difficulty": "Intermediate",
+    "citedBy": 18
+  },
+  {
+    "id": 235,
+    "title": "3D Pose Estimation for Sign Language Tutoring",
+    "url": "https://arxiv.org/abs/2405.06607",
+    "field": "Human-Computer Interaction",
+    "authors": [
+      "S. Thomas",
+      "W. Liu"
+    ],
+    "year": 2024,
+    "venue": "arXiv",
+    "abstract": "Builds responsive feedback loops for learners practicing sign articulation at home.",
+    "methodology": "computer vision + UX study",
+    "difficulty": "Intermediate",
+    "citedBy": 25
+  },
+  {
+    "id": 236,
+    "title": "Agent-Based Models of Farmers Market Resilience",
+    "url": "https://doi.org/10.1016/j.socec.2024.102393",
+    "field": "Economics",
+    "authors": [
+      "R. Edmonds",
+      "L. Chukwu"
+    ],
+    "year": 2024,
+    "venue": "Journal of Socio-Economics",
+    "abstract": "Simulates how local food markets adapt to shocks in fuel and weather conditions.",
+    "methodology": "agent-based simulation",
+    "difficulty": "Beginner",
+    "citedBy": 4
+  },
+  {
+    "id": 237,
+    "title": "Thermal Comfort Perception in Hybrid Classrooms",
+    "url": "https://doi.org/10.1016/j.buildenv.2024.111509",
+    "field": "Architecture",
+    "authors": [
+      "D. Ibrahim",
+      "S. Lopez"
+    ],
+    "year": 2024,
+    "venue": "Building and Environment",
+    "abstract": "Combines occupancy sensing and subjective surveys to model comfort variation by zone.",
+    "methodology": "sensor fusion + mixed methods",
+    "difficulty": "Beginner",
+    "citedBy": 14
+  },
+  {
+    "id": 238,
+    "title": "Cross-Lingual Fact Checking with Retrieval-Augmented Generation",
+    "url": "https://arxiv.org/abs/2406.07442",
+    "field": "Natural Language Processing",
+    "authors": [
+      "N. Haddad",
+      "M. Ferreira"
+    ],
+    "year": 2024,
+    "venue": "arXiv",
+    "abstract": "Evaluates multilingual retrieval pipelines for claim verification in low-resource settings.",
+    "methodology": "RAG + benchmark evaluation",
+    "difficulty": "Advanced",
+    "citedBy": 37
+  },
+  {
+    "id": 239,
+    "title": "Participatory Mapping for Flood Evacuation Planning",
+    "url": "https://doi.org/10.1016/j.ijdrr.2024.104233",
+    "field": "Water Resources",
+    "authors": [
+      "A. Mensah",
+      "P. Rossi"
+    ],
+    "year": 2024,
+    "venue": "International Journal of Disaster Risk Reduction",
+    "abstract": "Uses community-sourced maps to identify evacuation bottlenecks during flash floods.",
+    "methodology": "participatory GIS + scenario analysis",
+    "difficulty": "Beginner",
+    "citedBy": 19
+  },
+  {
+    "id": 240,
+    "title": "Multispecies Corridors in Expanding Suburban Regions",
+    "url": "https://doi.org/10.1016/j.landurbplan.2024.105028",
+    "field": "Urban Ecology",
+    "authors": [
+      "E. Doyle",
+      "K. Ibrahim"
+    ],
+    "year": 2024,
+    "venue": "Landscape and Urban Planning",
+    "abstract": "Proposes corridor placement strategies that balance housing growth and biodiversity connectivity.",
+    "methodology": "spatial optimization",
+    "difficulty": "Intermediate",
+    "citedBy": 29
   }
 ]

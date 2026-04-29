@@ -9,7 +9,7 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        accent: "#ecf294",
+        accent: "#0e8f8b",
       },
     },
   },

@@ -84,37 +84,44 @@ export default function ResultsPage() {
 
   return (
     <main className="space-y-6">
-      <h2 className="text-lg font-semibold text-accent">Results Dashboard</h2>
+      <section className="glass-panel p-5 fade-up-delay-2">
+        <h2 className="section-title">Results Dashboard</h2>
+        <p className="section-subtitle mt-2">
+          Compare session outcomes between self-directed and guided discovery.
+        </p>
+      </section>
 
-      <div className="grid gap-3 sm:grid-cols-2">
-        <div className="rounded border border-black/10 p-4 dark:border-white/20">
-          <h3 className="font-medium">Raw Mode</h3>
-          <p className="text-sm">Sessions: {raw.totalSessions}</p>
-          <p className="text-sm">Success rate: {raw.successRate.toFixed(1)}%</p>
-          <p className="text-sm">Avg time to success: {raw.avgTimeToSuccess.toFixed(1)} s</p>
-          <p className="text-sm">Avg clicks: {raw.avgClicks.toFixed(1)}</p>
+      <section className="grid gap-3 sm:grid-cols-2 fade-up-delay-3">
+        <div className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm">
+          <h3 className="text-lg font-semibold text-slate-900">Raw Mode</h3>
+          <p className="text-sm text-slate-700">Sessions: {raw.totalSessions}</p>
+          <p className="text-sm text-slate-700">Success rate: {raw.successRate.toFixed(1)}%</p>
+          <p className="text-sm text-slate-700">
+            Avg time to success: {raw.avgTimeToSuccess.toFixed(1)} s
+          </p>
+          <p className="text-sm text-slate-700">Avg clicks: {raw.avgClicks.toFixed(1)}</p>
         </div>
-        <div className="rounded border border-black/10 p-4 dark:border-white/20">
-          <h3 className="font-medium">Guided Mode</h3>
-          <p className="text-sm">Sessions: {guided.totalSessions}</p>
-          <p className="text-sm">Success rate: {guided.successRate.toFixed(1)}%</p>
-          <p className="text-sm">
+        <div className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm">
+          <h3 className="text-lg font-semibold text-slate-900">Guided Mode</h3>
+          <p className="text-sm text-slate-700">Sessions: {guided.totalSessions}</p>
+          <p className="text-sm text-slate-700">Success rate: {guided.successRate.toFixed(1)}%</p>
+          <p className="text-sm text-slate-700">
             Avg time to success: {guided.avgTimeToSuccess.toFixed(1)} s
           </p>
-          <p className="text-sm">Avg clicks: {guided.avgClicks.toFixed(1)}</p>
+          <p className="text-sm text-slate-700">Avg clicks: {guided.avgClicks.toFixed(1)}</p>
         </div>
-      </div>
+      </section>
 
-      <div className="rounded border border-black/10 p-4 text-sm dark:border-white/20">
-        <p className="font-medium">Success Rate Annotation</p>
-        <p>
+      <section className="rounded-2xl border border-cyan-100 bg-cyan-50/70 p-4 text-sm text-slate-700 fade-up-delay-3">
+        <p className="font-semibold text-slate-900">Success Rate Annotation</p>
+        <p className="mt-1">
           {successRateDiff >= 0
             ? `Guided mode is higher by ${successRateDiff.toFixed(1)} percentage points.`
             : `Raw mode is higher by ${Math.abs(successRateDiff).toFixed(1)} percentage points.`}
         </p>
-      </div>
+      </section>
 
-      <div className="flex gap-2">
+      <div className="flex flex-wrap gap-2 fade-up-delay-3">
         <MetricToggle
           value="success"
           currentValue={metric}
@@ -135,27 +142,30 @@ export default function ResultsPage() {
         />
       </div>
 
-      <div className="h-80 w-full rounded border border-black/10 p-2 text-accent dark:border-white/20">
+      <div className="h-80 w-full rounded-2xl border border-slate-200 bg-white p-3 text-accent shadow-sm fade-up-delay-3">
         {mounted && (
           <ResponsiveContainer width="100%" height="100%">
             <BarChart
               data={chartConfig.values}
               margin={{ top: 20, right: 20, left: 20, bottom: 20 }}
             >
-              <CartesianGrid strokeDasharray="3 3" />
+              <CartesianGrid strokeDasharray="3 3" stroke="#cbd5e1" />
               <XAxis
                 dataKey="mode"
+                tick={{ fill: "#334155" }}
                 label={{ value: "Mode", position: "insideBottom", offset: -10 }}
               />
               <YAxis
+                tick={{ fill: "#334155" }}
                 label={{
                   value: chartConfig.yAxisLabel,
                   angle: -90,
                   position: "insideLeft",
+                  fill: "#334155",
                 }}
               />
               <Tooltip />
-              <Bar dataKey="value" fill="currentColor" />
+              <Bar dataKey="value" fill="#0e8f8b" radius={[8, 8, 0, 0]} />
             </BarChart>
           </ResponsiveContainer>
         )}
